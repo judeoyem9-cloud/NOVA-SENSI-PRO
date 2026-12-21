@@ -1,0 +1,26 @@
+
+name: NOVA SENSI PRO APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get project files
+        uses: actions/checkout@v4
+
+      - name: Build Android APK
+        uses: ArtemSBulgakov/buildozer-action@v1
+
+      - name: Save APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: NOVA-SENSI-PRO-APK
+          path: bin/*.apk
+          if-no-files-found: error
+
