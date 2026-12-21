@@ -33,9 +33,15 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
 
-      - name: Install Android SDK packages
+      - name: Prepare Buildozer SDK
         run: |
-          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+          SDKMANAGER="$(find "$ANDROID_HOME/cmdline-tools" -name sdkmanager -type f | head -n 1)"
+          test -n "$SDKMANAGER"
+          BUILDOZER_SDK="$HOME/.buildozer/android/platform/android-sdk"
+          mkdir -p "$BUILDOZER_SDK/tools/bin"
+          ln -sf "$SDKMANAGER" "$BUILDOZER_SDK/tools/bin/sdkmanager"
+          yes | "$SDKMANAGER" --sdk_root="$BUILDOZER_SDK" --licenses
+          "$SDKMANAGER" --sdk_root="$BUILDOZER_SDK" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Install Buildozer
         run: |
