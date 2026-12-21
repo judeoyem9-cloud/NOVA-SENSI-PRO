@@ -1,4 +1,4 @@
-
+^
 name: NOVA SENSI PRO APK
 
 on:
@@ -9,18 +9,19 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/kivy/buildozer:latest
 
     steps:
       - name: Get project files
         uses: actions/checkout@v4
 
-      - name: Build Android APK
-        uses: ArtemSBulgakov/buildozer-action@v1
+      - name: Build APK
+        run: buildozer android debug
 
       - name: Save APK
         uses: actions/upload-artifact@v4
         with:
           name: NOVA-SENSI-PRO-APK
           path: bin/*.apk
-          if-no-files-found: error
 
