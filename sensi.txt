@@ -1,0 +1,209 @@
+General: 184
+Red Dot: 189
+2x Scope: 184
+4x Scope: 179
+Button Size: 46%
+DPI: 721
+
+General: 189
+Red Dot: 149
+2x Scope: 154
+4x Scope: 170
+Button Size: 42%
+DPI: 790
+
+General: 189
+Red Dot: 169
+2x Scope: 176
+4x Scope: 182
+Button Size: 39%
+DPI: 746
+
+General: 171
+Red Dot: 164
+2x Scope: 164
+4x Scope: 169
+Button Size: 42%
+DPI: 512
+
+General: 182
+Red Dot: 157
+2x Scope: 158
+4x Scope: 177
+Button Size: 35%
+DPI: 792
+
+General: 174
+Red Dot: 170
+2x Scope: 183
+4x Scope: 167
+Button Size: 42%
+DPI: 686
+
+General: 173
+Red Dot: 159
+2x Scope: 181
+4x Scope: 169
+Button Size: 36%
+DPI: 752
+
+General: 177
+Red Dot: 183
+2x Scope: 186
+4x Scope: 160
+Button Size: 37%
+DPI: 721
+
+General: 172
+Red Dot: 162
+2x Scope: 181
+4x Scope: 189
+Button Size: 51%
+DPI: 792
+
+General: 170
+Red Dot: 155
+2x Scope: 158
+4x Scope: 161
+Button Size: 43%
+DPI: 657
+
+General: 187
+Red Dot: 151
+2x Scope: 163
+4x Scope: 170
+Button Size: 50%
+DPI: 622
+
+General: 177
+Red Dot: 162
+2x Scope: 158
+4x Scope: 185
+Button Size: 43%
+DPI: 502
+
+General: 192
+Red Dot: 174
+2x Scope: 167
+4x Scope: 191
+Button Size: 41%
+DPI: 552
+
+General: 184
+Red Dot: 180
+2x Scope: 197
+4x Scope: 197
+Button Size: 36%
+DPI: 707
+
+General: 188
+Red Dot: 192
+2x Scope: 188
+4x Scope: 197
+Button Size: 31%
+DPI: 576
+
+General: 181
+Red Dot: 188
+2x Scope: 156
+4x Scope: 171
+Button Size: 39%
+DPI: 619
+
+General: 179
+Red Dot: 151
+2x Scope: 152
+4x Scope: 173
+Button Size: 49%
+DPI: 650
+
+General: 182
+Red Dot: 187
+2x Scope: 181
+4x Scope: 179
+Button Size: 54%
+DPI: 757
+
+General: 200
+Red Dot: 159
+2x Scope: 193
+4x Scope: 188
+Button Size: 34%
+DPI: 824
+
+General: 186
+Red Dot: 198
+2x Scope: 173
+4x Scope: 182
+Button Size: 40%
+DPI: 627
+
+General: 192
+Red Dot: 163
+2x Scope: 184
+4x Scope: 199
+Button Size: 47%
+DPI: 874
+
+General: 191
+Red Dot: 190
+2x Scope: 182
+4x Scope: 185
+Button Size: 32%
+DPI: 663
+
+General: 185
+Red Dot: 150
+2x Scope: 162
+4x Scope: 177
+Button Size: 39%
+DPI: 794
+
+6 General: 182
+Red Dot: 154
+2x Scope: 191
+4x Scope: 185
+Button Size: 34%
+DPI: 660
+
+7 General: 181
+Red Dot: 157
+2x Scope: 189
+4x Scope: 180
+Button Size: 30%
+DPI: 595
+
+General: 190
+Red Dot: 172
+2x Scope: 162
+4x Scope: 191
+Button Size: 48%
+DPI: 845
+
+General: 194
+Red Dot: 164
+2x Scope: 171
+4x Scope: 182
+Button Size: 50%
+DPI: 748
+
+General: 182
+Red Dot: 172
+2x Scope: 180
+4x Scope: 182
+Button Size: 40%
+DPI: 585
+
+General: 196
+Red Dot: 190
+2x Scope: 196
+4x Scope: 200
+Button Size: 34%
+DPI: 603
+
+General: 190
+Red Dot: 154
+2x Scope: 194
+4x Scope: 194
+Button Size: 44%
+DPI: 789 
