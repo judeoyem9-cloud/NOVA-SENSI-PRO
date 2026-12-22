@@ -1,4 +1,3 @@
-
 name: NOVA SENSI PRO APK
 
 on:
@@ -37,9 +36,15 @@ jobs:
         run: |
           SDKMANAGER="$(find "$ANDROID_HOME/cmdline-tools" -name sdkmanager -type f | head -n 1)"
           test -n "$SDKMANAGER"
+          AVDMANAGER="$(dirname "$SDKMANAGER")/avdmanager"
+          test -x "$AVDMANAGER"
+
           BUILDOZER_SDK="$HOME/.buildozer/android/platform/android-sdk"
           mkdir -p "$BUILDOZER_SDK/tools/bin"
+
           ln -sf "$SDKMANAGER" "$BUILDOZER_SDK/tools/bin/sdkmanager"
+          ln -sf "$AVDMANAGER" "$BUILDOZER_SDK/tools/bin/avdmanager"
+
           yes | "$SDKMANAGER" --sdk_root="$BUILDOZER_SDK" --licenses
           "$SDKMANAGER" --sdk_root="$BUILDOZER_SDK" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
@@ -57,4 +62,3 @@ jobs:
           name: NOVA-SENSI-PRO-APK
           path: bin/*.apk
           if-no-files-found: error
-
