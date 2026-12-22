@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 30px 15px;
+    background: #111;
+    border-bottom: 2px solid #ff1744;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 900;
+}
+
+header span {
+    color: #ff1744;
+}
+
+header p {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+main {
+    padding: 20px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #25000a, #111);
+    border: 1px solid #ff1744;
+    border-radius: 15px;
+    padding: 25px 18px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    color: #ff1744;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 9px;
+    border: 1px solid #ff1744;
+    background: #080808;
+    color: white;
+    outline: none;
+}
+
+section h2 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 25px;
+}
+.profile-card {
+    background: #151515;
+    border: 1px solid #333;
+    border-left: 3px solid #ff1744;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.profile-card h3 {
+    color: #ff1744;
+    margin-bottom: 12px;
+}
+
+.profile-card pre {
+    color: #ddd;
+    white-space: pre-wrap;
+    font-family: monospace;
+    margin-bottom: 15px;
+}
+
+.profile-card button {
+    background: #ff1744;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-weight: bold;
+}
